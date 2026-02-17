@@ -6,6 +6,14 @@ Universal instructions for all projects.
 - **Code templates:** [templates.md](./.gemini/templates.md) (Bash, Python, JavaScript)
 - **Development workflows:** [workflows.md](./.gemini/workflows.md) (Explore/Plan/Code/Commit, TDD)
 
+## Skills
+
+| Command | Purpose |
+| :--- | :--- |
+| `/commit` | Create a signed git commit with automatic semver tagging |
+| `/init-bash` | Scaffold a new bash script from the standard template |
+| `/init-python` | Scaffold a new Python module from the standard template |
+
 ## Agents
 
 | Agent | Purpose |

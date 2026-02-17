@@ -21,6 +21,14 @@ git clone https://github.com/wohlford/dotgemini.git ~/.gemini
 | [templates.md](templates.md) | Starter templates for Bash scripts, Python modules, and JavaScript |
 | [workflows.md](workflows.md) | Development workflows (Explore/Plan/Code/Commit, TDD) |
 
+### Skills
+
+| Command | Purpose |
+|---------|---------|
+| `/commit` | Create a signed git commit with automatic semver tagging |
+| `/init-bash` | Scaffold a new Bash script from the standard template |
+| `/init-python` | Scaffold a new Python module from the standard template |
+
 ### Agents
 
 | Agent | Purpose |
