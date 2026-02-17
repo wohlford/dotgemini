@@ -1,0 +1,12 @@
+# Gemini CLI internal state
+tmp/
+state.json
+
+# Authentication and secrets
+google_accounts.json
+oauth_creds.json
+trustedFolders.json
+installation_id
+
+# Backup files
+*.bak
