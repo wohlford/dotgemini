@@ -12,7 +12,12 @@ git clone https://github.com/wohlford/dotgemini.git ~/.gemini
 
 ## What's Included
 
-*Coming soon.*
+### Documentation
+
+| File | Purpose |
+|------|---------|
+| [GEMINI.md](GEMINI.md) | Global instructions loaded into every Gemini CLI session |
+| [STYLE.md](STYLE.md) | Code style and formatting standards (Bash, Python, JS, YAML, JSON, Markdown) |
 
 ## License
 
