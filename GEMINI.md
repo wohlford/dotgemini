@@ -3,6 +3,8 @@
 Universal instructions for all projects.
 
 - **Code style and formatting:** [STYLE.md](./.gemini/STYLE.md)
+- **Code templates:** [templates.md](./.gemini/templates.md) (Bash, Python, JavaScript)
+- **Development workflows:** [workflows.md](./.gemini/workflows.md) (Explore/Plan/Code/Commit, TDD)
 
 ## Environment
 

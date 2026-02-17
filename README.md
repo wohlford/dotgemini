@@ -18,6 +18,8 @@ git clone https://github.com/wohlford/dotgemini.git ~/.gemini
 |------|---------|
 | [GEMINI.md](GEMINI.md) | Global instructions loaded into every Gemini CLI session |
 | [STYLE.md](STYLE.md) | Code style and formatting standards (Bash, Python, JS, YAML, JSON, Markdown) |
+| [templates.md](templates.md) | Starter templates for Bash scripts, Python modules, and JavaScript |
+| [workflows.md](workflows.md) | Development workflows (Explore/Plan/Code/Commit, TDD) |
 
 ## License
 
