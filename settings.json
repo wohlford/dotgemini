@@ -1,0 +1,32 @@
+{
+  "security": {
+    "auth": {
+      "selectedType": "oauth-personal"
+    }
+  },
+  "general": {
+    "previewFeatures": true
+  },
+  "ui": {
+    "theme": "Default Light"
+  },
+  "experimental": {
+    "enableAgents": true
+  },
+  "hooks": {
+    "AfterTool": [
+      {
+        "matcher": "write_file|replace",
+        "hooks": [
+          {
+            "name": "style-check",
+            "type": "command",
+            "command": "~/.gemini/scripts/style-check.sh",
+            "timeout": 10000,
+            "description": "Validate file edits against STYLE.md"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -35,6 +35,12 @@ git clone https://github.com/wohlford/dotgemini.git ~/.gemini
 |-------|---------|
 | `style-reviewer` | Review code files for STYLE.md compliance |
 
+### Hooks
+
+| Event | Trigger | Script |
+|-------|---------|--------|
+| AfterTool | write_file, replace | [`scripts/style-check.sh`](scripts/style-check.sh) — validates file format, syntax, and style on every edit |
+
 ## License
 
 [MIT](LICENSE)
